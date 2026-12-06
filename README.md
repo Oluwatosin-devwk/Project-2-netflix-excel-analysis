@@ -1,4 +1,3 @@
-# Project-2-netflix-excel-analysis
 # Netflix Content Analysis (Excel)
 
 ## Objective
